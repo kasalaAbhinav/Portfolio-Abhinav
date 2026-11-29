@@ -7,23 +7,35 @@ gsap.registerPlugin(ScrollTrigger);
 const skillCategories = [
   {
     category: "Programming Languages",
-    skills: ["Java", "Python", "JavaScript", "TypeScript"],
+    skills: ["Python", "Java", "JavaScript", "SQL"],
   },
   {
-    category: "Frontend Development",
-    skills: ["React.js", "Next.js", "HTML5/CSS3", "Tailwind CSS"],
+    category: "Generative AI & LLM Engineering",
+    skills: ["LLM Integration", "LLM Agents", "Tool Calling", "Function Calling", "RAG", "Prompt Engineering", "LLM Evaluation", "Google Generative AI"],
   },
   {
     category: "Backend Development",
-    skills: ["Node.js", "Express.js", "MongoDB", "PostgreSQL"],
+    skills: ["Python Backend Development", "Node.js", "Express.js", "Spring Boot", "Spring Data JPA", "REST APIs", "Maven"],
   },
   {
     category: "AI/ML & Data Science",
-    skills: ["TensorFlow", "PyTorch", "OpenCV", "Scikit-learn"],
+    skills: ["Machine Learning", "Deep Learning", "YOLOv5", "YOLOv8", "OpenCV", "Transfer Learning", "Model Evaluation", "Model Optimization"],
+  },
+  {
+    category: "Retrieval & Search Technologies",
+    skills: ["Embeddings", "Vector Databases", "Semantic Search"],
+  },
+  {
+    category: "Frontend Development",
+    skills: ["React.js", "HTML5/CSS3", "Tailwind CSS"],
+  },
+  {
+    category: "Databases",
+    skills: ["MongoDB", "MySQL"],
   },
   {
     category: "Tools & Technologies",
-    skills: ["Docker", "Git/GitHub", "Linux", "AWS"],
+    skills: ["Docker", "Git/GitHub", "Postman", "ONNX", "TensorBoard", "Weights & Biases"],
   },
 ];
 

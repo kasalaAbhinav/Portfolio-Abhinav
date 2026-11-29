@@ -16,8 +16,8 @@ const projects = [
     title: "Vidya Disha",
     subtitle: "AI-Powered Career Advisor",
     description:
-      "AI-driven career advisory platform using Google Generative AI and MERN stack for personalized guidance. Features responsive React interfaces, secure JWT authentication, MongoDB schemas, and an integrated AI chat and mentorship framework for real-time insights.",
-    tech: ["React.js", "Node.js", "Express.js", "MongoDB", "Google Generative AI", "JWT"],
+      "Developed an AI-powered career guidance application integrating Google Generative AI with the MERN stack to deliver personalized, context-aware career assistance. Implemented LLM-powered conversational functionality, prompt engineering, LLM agents, tool/function calling, and Retrieval-Augmented Generation (RAG). Evaluated LLM outputs for response quality and relevance, while building React interfaces, Node.js and Express backend services, REST APIs, MongoDB data management, and JWT-based authentication.",
+    tech: ["React.js", "Node.js", "Express.js", "MongoDB", "Google Generative AI", "LLM Agents", "RAG", "Prompt Engineering", "LLM Evaluation","JWT"],
   },
   {
     title: "HealChain",

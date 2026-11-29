@@ -54,10 +54,15 @@ const AboutSection = () => {
 
           <div>
             <p className="text-muted-foreground text-lg leading-relaxed mb-8 about-animate">
-              Final-year B.Tech AI/ML student with strong expertise in full-stack development
-              and machine learning. Experienced in building scalable applications and deploying
-              AI models for real-world problems. Research intern at MulticoreWare, working on
-              edge AI and computer vision systems.
+              I'm Abhinav, a Computer Science graduate passionate about building intelligent applications and AI-powered software products.
+
+My experience spans AI/ML research, LLM application development, and full-stack engineering. During my research internship at MulticoreWare, I worked on computer vision models, deep learning optimization, and edge AI deployment.
+
+I've also worked on AI-powered applications involving Google Generative AI, LLM agents, tool calling, Retrieval-Augmented Generation (RAG), and LLM evaluation.
+
+I enjoy solving engineering problems, experimenting with emerging AI technologies, and building practical solutions that combine intelligent systems with reliable software engineering.
+
+Currently focused on LLM engineering, AI agents, Python backend development, and scalable AI applications.
             </p>
 
             <div className="grid grid-cols-3 gap-3">
