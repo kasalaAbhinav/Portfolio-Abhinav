@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { Github, Linkedin, Mail } from "lucide-react";
+import { Linkedin, Mail } from "lucide-react";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -74,9 +74,6 @@ const ContactSection = () => {
         </form>
 
         <div className="flex justify-center gap-6 mt-12 contact-animate">
-          <a href="https://github.com/kasalaabhinav" target="_blank" rel="noopener noreferrer" className="glass glass-hover p-3 rounded-xl transition-all glow-border-hover" data-hover>
-            <Github size={22} />
-          </a>
           <a href="https://www.linkedin.com/in/abhinavkasala/" target="_blank" rel="noopener noreferrer" className="glass glass-hover p-3 rounded-xl transition-all glow-border-hover" data-hover>
             <Linkedin size={22} />
           </a>

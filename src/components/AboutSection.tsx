@@ -41,7 +41,7 @@ const AboutSection = () => {
             <div className="relative group">
               <div className="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden glow-border glow-box transition-all duration-500 group-hover:scale-105">
                 <img
-                  src="/images/about-me.png"
+                  src={`${import.meta.env.BASE_URL}images/about-me.png`}
                   alt="Profile picture"
                   className="w-full h-full object-cover"
                 />

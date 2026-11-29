@@ -1,7 +1,6 @@
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { ExternalLink, Github } from "lucide-react";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -12,7 +11,6 @@ const projects = [
     description:
       "Real-time music recommendation system that analyzes facial expressions to suggest mood-based tracks. Implements a pre-trained neural network for emotion detection with accurate classification across multiple expressions, integrated with YouTube API for seamless media playback.",
     tech: ["Python", "OpenCV", "TensorFlow/Keras", "NumPy", "YouTube API"],
-    github: "https://github.com/kasalaAbhinav/Music-Recommendation-System-Based-on-Facial-Expression",
   },
   {
     title: "Vidya Disha",
@@ -20,7 +18,6 @@ const projects = [
     description:
       "AI-driven career advisory platform using Google Generative AI and MERN stack for personalized guidance. Features responsive React interfaces, secure JWT authentication, MongoDB schemas, and an integrated AI chat and mentorship framework for real-time insights.",
     tech: ["React.js", "Node.js", "Express.js", "MongoDB", "Google Generative AI", "JWT"],
-    github: "https://github.com/kasalaAbhinav/VIDIYADISHA",
   },
   {
     title: "HealChain",
@@ -28,7 +25,6 @@ const projects = [
     description:
       "Privacy-preserving healthcare AI platform using Federated Learning, Blockchain, and Explainable AI for secure multi-hospital collaboration. Features trust-based aggregation with smart contracts and an interactive dashboard for XAI clinical decision support.",
     tech: ["Python", "Federated Learning", "Blockchain", "XAI", "Smart Contracts"],
-    github: "#",
   },
 ];
 
@@ -86,16 +82,6 @@ const ProjectsSection = () => {
                     {t}
                   </span>
                 ))}
-              </div>
-              <div className="flex gap-3">
-                {p.github !== "#" && (
-                  <a href={p.github} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors" data-hover>
-                    <Github size={16} /> Code
-                  </a>
-                )}
-                <a href={p.github} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors ml-auto" data-hover>
-                  <ExternalLink size={16} /> View
-                </a>
               </div>
             </div>
           ))}
